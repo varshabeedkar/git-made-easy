@@ -1,0 +1,4 @@
+"Git quick start"
+git status
+git add stages selected changes
+git commit records staged change
